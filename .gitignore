@@ -11,3 +11,5 @@ output/
 *.txt
 data/
 metadata/
+# Spectre/ is a separate nested git repository (Juneil-Jang/Spectre) — do not track here
+/Spectre/
